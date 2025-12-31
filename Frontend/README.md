@@ -62,7 +62,7 @@ The app will be available at `http://localhost:3000`
 
 ## Backend API Requirements
 
-The frontend expects a backend API running on `http://localhost:5000` with the following endpoints:
+The frontend expects a backend API running on `https://todo-app-backend-5a2r.vercel.app` with the following endpoints:
 
 ### Authentication
 - `POST /api/auth/signup` - User registration
@@ -101,7 +101,7 @@ The frontend expects a backend API running on `http://localhost:5000` with the f
 
 ## Environment Setup
 
-The app uses a proxy configuration in `vite.config.js` to forward `/api` requests to `http://localhost:5000`. Make sure your backend server is running on that port, or update the proxy target accordingly.
+The app uses a proxy configuration in `vite.config.js` to forward `/api` requests to `https://todo-app-backend-5a2r.vercel.app`. For production, the backend URL is configured via the `VITE_API_URL` environment variable in the `.env` file.
 
 ## Features Explained
 

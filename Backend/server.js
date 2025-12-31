@@ -1,8 +1,21 @@
 const express = require("express");
 const mongoose = require("mongoose");
+const cors = require("cors");
 require("dotenv").config();
 
 const app = express();
+
+// ✅ CORS (VERY IMPORTANT FOR DEPLOYMENT)
+app.use(
+  cors({
+    origin: [
+      "http://localhost:3000", // local frontend
+      "https://todo-app-3ssw.vercel.app", // deployed frontend
+    ],
+    credentials: true,
+  })
+);
+
 app.use(express.json());
 
 // MongoDB connection

@@ -76,7 +76,7 @@ app.use("/api/auth", require("./routes/auth"));
 app.use("/api/todos", require("./routes/todos"));
 
 app.get("/", (req, res) => {
-  res.send("Backend running 🚀");
+  res.send("Backend running ");
 });
 
 app.use((err, req, res, next) => {
